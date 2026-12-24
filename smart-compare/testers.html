@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>השוואה חכמה – הרשמה לבודקים</title>
+<meta name="description" content="אפליקציה שסורקת ברקוד של מוצר מזון ומשווה ערכים תזונתיים, סימון אדום, אלרגנים וכשרות. מחפש בודקים עם טלפון אנדרואיד לפני ההשקה ב-Google Play.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="השוואה חכמה – מחפש בודקים">
+<meta property="og:description" content="סורקים ברקוד ומשווים מוצרי מזון בשניות. עזרו לי לבדוק את האפליקציה לפני ההשקה ב-Google Play.">
+<meta property="og:image" content="https://weinproduction.github.io/smart-compare/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:url" content="https://weinproduction.github.io/smart-compare/testers.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --g: #1B7F5A; --gd: #15684A; --gp: #e6f4ee; --ink: #14211c; --mut: #56665f; --y: #FFC83D; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.65; font-size: 17px; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header { background: linear-gradient(135deg, #2BA374, var(--gd)); color: #fff; padding: 36px 0 44px; }
+  .hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+  .brand img { width: 52px; height: 52px; border-radius: 14px; }
+  .brand span { font-weight: 700; font-size: 20px; }
+  h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.1; margin: 0 0 14px; }
+  .lead { font-size: 19px; margin: 0 0 24px; opacity: .95; }
+  .cta { display: inline-block; background: var(--y); color: #1d2b20; font-weight: 800; font-size: 19px; text-decoration: none; padding: 15px 30px; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+  .cta:hover { filter: brightness(1.05); }
+  .note { font-size: 14px; opacity: .9; margin-top: 10px; }
+  .phone { justify-self: center; width: min(280px, 100%); border-radius: 30px; border: 8px solid #0f2a20; overflow: hidden; box-shadow: 0 18px 40px rgba(0,0,0,.3); background: #f4f5f2; }
+  .phone img { display: block; width: 100%; }
+  section { padding: 44px 0 8px; }
+  h2 { font-size: 26px; margin: 0 0 18px; color: var(--g); }
+  .need { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .need div { background: var(--gp); border-radius: 16px; padding: 18px; }
+  .need b { display: block; font-size: 30px; color: var(--g); line-height: 1.1; margin-bottom: 6px; }
+  ol.how { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 12px; }
+  ol.how li { counter-increment: s; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: start; }
+  ol.how li::before { content: counter(s); width: 44px; height: 44px; border-radius: 50%; background: var(--g); color: #fff; font-weight: 800; font-size: 20px; display: grid; place-items: center; }
+  ul.feat { padding: 0; margin: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 24px; }
+  ul.feat li { padding-inline-start: 28px; position: relative; }
+  ul.feat li::before { content: "✓"; position: absolute; inset-inline-start: 0; color: var(--g); font-weight: 800; }
+  .warn { background: #fff4d6; border-radius: 12px; padding: 12px 16px; margin-top: 14px; }
+  .nw { white-space: nowrap; }
+  .final { text-align: center; padding: 48px 0 60px; }
+  .final .cta { background: var(--g); color: #fff; }
+  footer { border-top: 1px solid #e2ebe7; color: var(--mut); font-size: 14px; padding: 20px 0 32px; }
+  footer a { color: var(--g); }
+  @media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; }
+    .phone { width: 220px; }
+    .need, ul.feat { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hero">
+    <div>
+      <div class="brand"><img src="icon.png" alt=""><span>השוואה חכמה</span></div>
+      <h1>עומדים מול המדף ומתלבטים בין שני מוצרים?</h1>
+      <p class="lead">סורקים ברקוד, והאפליקציה מראה בשניות מה עדיף: ערכים תזונתיים, סימון אדום, אלרגנים וכשרות. לפני ההשקה <span class="nw">ב-Google Play</span> אני מחפש בודקים.</p>
+      <a class="cta" href="https://forms.gle/yHLBKod5tBkeBtXLA">אני רוצה לבדוק ←</a>
+      <div class="note">הרשמה של דקה · טלפון אנדרואיד בלבד</div>
+    </div>
+    <div class="phone"><img src="shot-compare.jpg" alt="מסך השוואה בין שני משקאות באפליקציה: טבלת סיכום וערכים תזונתיים"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>מה צריך ממך</h2>
+    <div class="need">
+      <div><b>📱</b>טלפון אנדרואיד וכתובת Gmail שמחוברת <span class="nw">ל-Google Play</span> בטלפון.</div>
+      <div><b>14 יום</b>להשאיר את האפליקציה מותקנת, ולפתוח אותה מדי פעם – לסרוק מוצר או שניים.</div>
+      <div><b>💬</b>לספר לי מה עבד, מה לא ומה חסר. כל הערה עוזרת.</div>
+    </div>
+    <div class="warn">למה 14 יום? Google דורשת שהאפליקציה תיבדק שבועיים ברציפות לפני שהיא עולה לחנות. מי שמוחק אותה באמצע כבר לא נספר.</div>
+  </section>
+
+  <section>
+    <h2>איך זה עובד</h2>
+    <ol class="how">
+      <li><div><b>נרשמים בטופס</b> – שם, כתובת Gmail וטלפון.</div></li>
+      <li><div><b>מקבלים ממני מייל עם קישור</b> – פותחים אותו בטלפון ולוחצים "אני מסכים/ה".</div></li>
+      <li><div><b>מתקינים <span class="nw">מ-Google Play</span></b> – כמו כל אפליקציה. עדכונים יגיעו אוטומטית.</div></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>מה האפליקציה עושה</h2>
+    <ul class="feat">
+      <li>סריקת ברקוד או חיפוש לפי שם</li>
+      <li>השוואה בין מוצרים – הערך העדיף מסומן בירוק</li>
+      <li>סימון אדום של משרד הבריאות וכפיות סוכר</li>
+      <li>רכיבים, אלרגנים וכשרות</li>
+      <li>פרופילים: ילד, ספורטאי, ללא גלוטן, לב ולחץ דם</li>
+      <li>מוצר חסר? מצלמים את האריזה והאפליקציה קוראת את הנתונים</li>
+    </ul>
+  </section>
+
+  <div class="final">
+    <a class="cta" href="https://forms.gle/yHLBKod5tBkeBtXLA">להרשמה לבדיקה ←</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    הפרטים בטופס משמשים רק לבדיקה ולא מועברים לאף אחד · <a href="privacy.html">מדיניות פרטיות</a> · <a href="mailto:weinproduction88@gmail.com">weinproduction88@gmail.com</a>
+  </div>
+</footer>
+</body>
+</html>
