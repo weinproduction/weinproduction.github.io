@@ -44,6 +44,7 @@
   ul.feat li::before { content: "✓"; position: absolute; inset-inline-start: 0; color: var(--g); font-weight: 800; }
   .warn { background: #fff4d6; border-radius: 12px; padding: 12px 16px; margin-top: 14px; }
   .nw { white-space: nowrap; }
+  .step { display: inline-block; margin-top: 10px; background: var(--g); color: #fff; font-weight: 700; text-decoration: none; padding: 11px 18px; border-radius: 12px; }
   .final { text-align: center; padding: 48px 0 60px; }
   .final .cta { background: var(--g); color: #fff; }
   footer { border-top: 1px solid #e2ebe7; color: var(--mut); font-size: 14px; padding: 20px 0 32px; }
@@ -62,8 +63,8 @@
       <div class="brand"><img src="icon.png" alt=""><span>השוואה חכמה</span></div>
       <h1>עומדים מול המדף ומתלבטים בין שני מוצרים?</h1>
       <p class="lead">סורקים ברקוד, והאפליקציה מראה בשניות מה עדיף: ערכים תזונתיים, סימון אדום, אלרגנים וכשרות. לפני ההשקה <span class="nw">ב-Google Play</span> אני מחפש בודקים.</p>
-      <a class="cta" href="https://forms.gle/yHLBKod5tBkeBtXLA">אני רוצה לבדוק ←</a>
-      <div class="note">הרשמה של דקה · טלפון אנדרואיד בלבד</div>
+      <a class="cta" href="#join">אני רוצה לבדוק ←</a>
+      <div class="note">שני צעדים, דקה אחת · טלפון אנדרואיד בלבד</div>
     </div>
     <div class="phone"><img src="shot-compare.jpg" alt="מסך השוואה בין שני משקאות באפליקציה: טבלת סיכום וערכים תזונתיים"></div>
   </div>
@@ -81,12 +82,12 @@
   </section>
 
   <section>
-    <h2>איך זה עובד</h2>
+    <h2 id="join">איך מצטרפים – שני צעדים</h2>
     <ol class="how">
-      <li><div><b>נרשמים בטופס</b> – שם, כתובת Gmail וטלפון.</div></li>
-      <li><div><b>מקבלים ממני מייל עם קישור</b> – פותחים אותו בטלפון ולוחצים "אני מסכים/ה".</div></li>
-      <li><div><b>מתקינים <span class="nw">מ-Google Play</span></b> – כמו כל אפליקציה. עדכונים יגיעו אוטומטית.</div></li>
+      <li><div><b>מצטרפים לרשימת הבודקים</b> – לוחצים על הכפתור ואז על "הצטרפות לקבוצה". לחיצה אחת, עם חשבון ה-Google שבטלפון.<br><a class="step" href="https://groups.google.com/g/smart-compare-testers">1. הצטרפות לרשימת הבודקים ←</a></div></li>
+      <li><div><b>מתקינים <span class="nw">מ-Google Play</span></b> – לוחצים "אני רוצה להצטרף", ואז "הורדה". עדכונים יגיעו אוטומטית.<br><a class="step" href="https://play.google.com/apps/testing/io.github.weinproduction.compare">2. התקנה <span class="nw">מ-Google Play</span> ←</a></div></li>
     </ol>
+    <div class="warn">חשוב לעשות את שני הצעדים מאותו חשבון Google שמחובר <span class="nw">ל-Google Play</span> בטלפון. אם בצעד 2 כתוב שהאפליקציה לא זמינה – חכו דקה-שתיים אחרי צעד 1 ונסו שוב.</div>
   </section>
 
   <section>
@@ -102,13 +103,13 @@
   </section>
 
   <div class="final">
-    <a class="cta" href="https://forms.gle/yHLBKod5tBkeBtXLA">להרשמה לבדיקה ←</a>
+    <a class="cta" href="#join">להצטרפות ←</a>
   </div>
 </main>
 
 <footer>
   <div class="wrap">
-    הפרטים בטופס משמשים רק לבדיקה ולא מועברים לאף אחד · <a href="privacy.html">מדיניות פרטיות</a> · <a href="mailto:weinproduction88@gmail.com">weinproduction88@gmail.com</a>
+    רשימת הבודקים משמשת רק לבדיקה ולא מועברת לאף אחד · <a href="privacy.html">מדיניות פרטיות</a> · <a href="mailto:weinproduction88@gmail.com">weinproduction88@gmail.com</a>
   </div>
 </footer>
 </body>
